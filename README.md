@@ -11,7 +11,7 @@
 ## 🔨 Recently working on
 
 <!--RECENT:START-->
-- [quanx](https://github.com/blacksheep81/quanx) — 圈叉 · 从 Telegram 讨论整理的 Quantumult X 配置、分流规则与使用笔记 · 2026-12-08
+- [quanx](https://github.com/blacksheep81/quanx) — 圈叉 · 从 Telegram 讨论整理的 Quantumult X 配置、分流规则与使用笔记 · 2026-12-09
 - [token-radar](https://github.com/blacksheep81/token-radar) · 2026-11-30
 - [webgl-deck-skill](https://github.com/blacksheep81/webgl-deck-skill) · 2026-11-26
 - [ui-design-toolkit](https://github.com/blacksheep81/ui-design-toolkit) — UI design skill with a five-step workflow, 20 design principles, resource catalog and source references · 2026-11-11
